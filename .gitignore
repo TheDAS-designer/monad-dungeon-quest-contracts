@@ -1,0 +1,46 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Hardhat / Ethereum
+# ------------------
+# Compiled contract artifacts
+artifacts/
+
+# Hardhat cache
+cache/
+
+# Generated TypeScript types for contracts
+typechain-types/
+
+# Hardhat reports
+coverage
+coverage.json
+# Hardhat task list
+tasks.json
+
+# Environment variables - VERY IMPORTANT to ignore for security
+# Contains private keys, API keys, etc.
+.env
+
+
+# Node.js & Dependencies
+# ----------------------
+# Dependency directories
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# Operating System generated files
+# --------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
